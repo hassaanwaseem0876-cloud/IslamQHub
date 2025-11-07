@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IslamQHub</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  text-align:center;
+  background:#f7f6ee;
+  margin:0;
+  transition:0.4s;
+  color:#2e2b26;
+}
+
+/* Dark Mode */
+.dark{
+  background:#0d0d0d;
+  color:white;
+}
+.dark header{
+  background:#1b1b1b;
+  border-bottom:3px solid #444;
+}
+.dark .section{
+  background:#1b1b1b;
+  border-color:#444;
+}
+.dark button{
+  background:#444;
+  color:white;
+}
+.dark button:hover{
+  background:#666;
+}
+.dark .subscribe{
+  background:#cc0000;
+}
+.dark .subscribe:hover{
+  background:#a30000;
+}
+.dark .box{
+  background:#222;
+  border-color:#555;
+}
+.dark .box:hover{
+  background:#333;
+}
+
+/* Header & Logo */
+header{
+  background:#efe7c9;
+  padding:18px;
+  border-bottom:3px solid #d4c89f;
+  position:relative;
+}
+header img{
+  width:120px;
+  border-radius:50%;
+  box-shadow:0 0 18px #d4c89f;
+}
+h2{
+  margin-top:8px;
+  color:#7a6a3a;
+  font-weight:700;
+  transition: color 0.4s;
+}
+
+/* Back Button */
+#backBtn{
+  position:absolute;
+  top:15px;
+  right:15px;
+  padding:6px 10px;
+  font-size:14px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  display:none;
+  background:#c9b673;
+  color:white;
+  transition:0.3s;
+}
+#backBtn:hover{
+  background:#b8a45c;
+}
+
+/* Buttons */
+button{
+  width:85%;
+  padding:14px;
+  margin:7px;
+  border:none;
+  background:#c9b673;
+  color:white;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{
+  background:#b8a45c;
+}
+.subscribe{
+  background:#ff2d2d;
+}
+.subscribe:hover{
+  background:#cc0000;
+}
+
+/* Sections */
+.section{
+  display:none;
+  background:white;
+  width:90%;
+  margin:auto;
+  padding:20px;
+  border-radius:10px;
+  border:2px solid #d4c89f;
+  text-align:center;
+  margin-top:12px;
+  font-size:18px;
+  line-height:2;
+  transition: color 0.4s, background 0.4s;
+}
+.arabic{
+  font-size:22px;
+  direction:rtl;
+  line-height:2.3;
+  transition: color 0.4s;
+}
+.box{
+  background:#f0e6c9;
+  border:2px solid #d4c89f;
+  border-radius:10px;
+  padding:15px;
+  margin:10px 0;
+  transition:0.3s;
+}
+.box:hover{
+  background:#e5dca3;
+}
+</style>
+
+<script>
+function toggleDark(){
+  document.body.classList.toggle("dark");
+}
+
+function showSection(id){
+  var sections=document.getElementsByClassName("section");
+  for(let sec of sections){ sec.style.display="none"; }
+  document.getElementById(id).style.display="block";
+  document.getElementById('home').style.display="none";
+  document.getElementById('backBtn').style.display="block";
+}
+
+function goHome(){
+  var sections=document.getElementsByClassName("section");
+  for(let sec of sections){ sec.style.display="none"; }
+  document.getElementById('home').style.display="block";
+  document.getElementById('backBtn').style.display="none";
+}
+
+function openYT(){
+  window.open("https://youtube.com/@islamic-shorts-sikandar?si=dk1AAkDRDpQlsYSL","_blank");
+}
+
+window.onload=function(){
+  goHome();
+};
+</script>
+
+</head>
+<body>
+
+<header>
+  <img src="https://raw.githubusercontent.com/hassaanwaseem0876-cloud/Logos/main/file_00000000f4a872088b0a7e6bb832cd24.png">
+  <h2>📿 IslamQHub</h2>
+  <button id="backBtn" onclick="goHome()">⬅ Back</button>
+</header>
+
+<br>
+
+<button onclick="toggleDark()">🌙 Dark Mode</button>
+<button onclick="showSection('surahs')">📖 Surahs</button>
+<button onclick="showSection('duas')">🙏 Duas</button>
+<button onclick="showSection('kalimas')">🕌 6 Kalimas</button>
+<button onclick="showSection('coming')">🔜 Coming Soon</button>
+<button class="subscribe" onclick="openYT()">❤️ SUBSCRIBE TO THE CHANNEL</button>
+
+<!-- Home Section -->
+<div id="home" class="section">
+  <h3>🌟 Welcome to IslamQHub</h3>
+  <div class="arabic box">Select a section above to start reading.</div>
+</div>
+
+<!-- Surahs -->
+<div id="surahs" class="section">
+<h3>📖 5 Surahs</h3>
+<div class="arabic box">
+<b>Surah Al-Fatiha</b><br>
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ<br>
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>
+الرَّحْمَٰنِ الرَّحِيمِ<br>
+مَالِكِ يَوْمِ الدِّينِ<Br>
+إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>
+صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ<br>
+غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+</div>
+<div class="arabic box">
+<b>Surah Ikhlas</b><br>
+قُلْ هُوَ اللّٰهُ أَحَدٌ<br>
+اللّٰهُ الصَّمَدُ<br>
+لَمْ يَلِدْ وَلَمْ يُولَدْ<Br>
+وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+</div>
+<div class="arabic box">
+<b>Surah Falaq</b><br>
+قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ<br>
+مِن شَرِّ مَا خَلَقَ<br>
+وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ<Br>
+وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ<br>
+وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+</div>
+<div class="arabic box">
+<b>Surah Naas</b><br>
+قُلْ أَعُوذُ بِرَبِّ النَّاسِ<br>
+مَلِكِ النَّاسِ<br>
+إِلَٰهِ النَّاسِ<br>
+مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ<Br>
+الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ<br>
+مِنَ الْجِنَّةِ وَالنَّاسِ
+</div>
+<div class="arabic box">
+<b>Surah Kausar</b><br>
+إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ<br>
+فَصَلِّ لِرَبِّكَ وَانْحَرْ<Br>
+إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ
+</div>
+</div>
+
+<!-- Duas -->
+<div id="duas" class="section">
+<h3>🙏 10 Duas</h3>
+<div class="arabic box"><b>1) Rizq Mein Izafa Ki Dua</b><br>
+اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ</div>
+<div class="arabic box"><b>2) Hifazat Ki Dua</b><br>
+بِسْمِ اللّٰهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ</div>
+<div class="arabic box"><b>3) Ghar Me Barkat</b><br>
+اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا</div>
+<div class="arabic box"><b>4) Ilm Me Izafa</b><br>
+رَّبِّ زِدْنِي عِلْمًا</div>
+<div class="arabic box"><b>5) Maaf Ki Dua</b><br>
+رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ</div>
+<div class="arabic box"><b>6) Dukh Door Hone Ki Dua</b><br>
+حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ</div>
+<div class="arabic box"><b>7) Sehat Ki Dua</b><br>
+اللَّهُمَّ اشْفِ مَرْضَانَا</div>
+<div class="arabic box"><b>8) Safar Ki Dua</b><br>
+سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا</div>
+<div class="arabic box"><b>9) Dil Ko Sukoon</b><br>
+أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div>
+<div class="arabic box"><b>10) Har Pareshani Ka Hal</b><br>
+لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ</div>
+</div>
+
+<!-- 6 Kalimas -->
+<div id="kalimas" class="section">
+<h3>🕌 6 Kalimas</h3>
+<div class="arabic box"><b>1️⃣ Kalima Tayyiba:</b><br>لَا إِلٰهَ إِلَّا اللّٰهُ مُحَمَّدٌ رَسُولُ اللّٰهِ</div>
+<div class="arabic box"><b>2️⃣ Kalima Shahadat:</b><br>أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</div>
+<div class="arabic box"><b>3️⃣ Kalima Tamjeed:</b><br>سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيم</div>
+<div class="arabic box"><b>4️⃣ Kalima Tawheed:</b><br>لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِير</div>
+<div class="arabic box"><b>5️⃣ Kalima Astaghfar:</b><br>اَسْتَغْفِرُ اللہَ رَبِّیْ مِنْ کُلِّ ذَنْبٍ اَذْنَبْتُہٗ عَمَدًا اَوْخَطَأً سِرًّا اَوْ عَلَانِیَۃً وَّاَتُوْبُ اِلَیْہِ مِنَ الذَّنْبِ الَّذِیْۤ اَعْلَمُ وَمِنَ الذَّنْبِ الَّذِیْ لَآ اَعْلَمُ اِنَّکَ اَنْتَ عَلَّامُ الْغُیُوْبِ وَسَتَّارُ الْعُیُوْبِ وَغَفَّارُ الذُّنُوْبِ وَلَا حَوْلَ وَلَا قُوَّۃَ اِلَّا بِاللہِ الْعَلِیِّ الْعَظِیْمِ</div>
+<div class="arabic box"><b>6️⃣ Kalima Radde Kufr:</b><br>اَللّٰهُمَّ اِنِّیْٓ اَعُوْذُ بِكَ مِنْ اَنْ اُشْرِكَ بِكَ شَيْئًا وَّاَنَآ اَعْلَمُ بِهٖ وَ اَسْتَغْفِرُكَ لِمَا لَآ اَعْلَمُ بِهٖ تُبْتُ عَنْهُ وَ تَبَرَّأْتُ مِنَ الْكُفْرِ وَ الشِّرْكِ وَ الْكِذْبِ وَ الْغِيْبَةِ وَ الْبِدْعَةِ وَ النَّمِيْمَةِ وَ الْفَوَاحِشِ وَ الْبُهْتَانِ وَ الْمَعَاصِىْ كُلِّہَا وَ اَسْلَمْتُ وَ اَقُوْلُ لَآ اِلٰهَ إِلَّا اللهُ مُحَمَّدٌ رَّسُوْلُ اللهِؕ</div>
+</div>
+
+<!-- Coming Soon -->
+<div id="coming" class="section">
+<h3>🔜 Coming Soon</h3>
+<div class="arabic box">Coming Soon 🔜 working on the section</div>
+</div>
+
+</body>
+</html>
